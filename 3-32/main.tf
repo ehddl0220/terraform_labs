@@ -25,25 +25,25 @@
 #     value =var.boolean
 # }
 
-variable "list" {
-  default = [
-    "google",
-    "vmware",
-    "amazon",
-    "microsoft"
-  ]
-}
+# variable "list" {
+#   default = [
+#     "google",
+#     "vmware",
+#     "amazon",
+#     "microsoft"
+#   ]
+# }
 
-output "list_index_0" {
-  value = var.list.0
-}
+# output "list_index_0" {
+#   value = var.list.0
+# }
 
-output "list_all" {
-  value = [
-    for i in var.list :
-    upper(i)
-  ]
-}
+# output "list_all" {
+#   value = [
+#     for i in var.list :
+#     upper(i)
+#   ]
+# }
 
 # variable "map" { # Sorting
 #   default = {
@@ -52,6 +52,11 @@ output "list_all" {
 #     gcp   = "google"
 #   }
 # }
+
+# output "map_output" {
+#   value = var.map["gcp"]
+# }
+
 
 # variable "set" { # Sorting
 #   type = set(string)
